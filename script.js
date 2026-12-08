@@ -97,7 +97,7 @@ var Q = [
     e: "💝",
     t: "Qaysi holat sizni eng xursand qiladi?",
     k: "one",
-    lab: "Sevgi tili",
+    lab: "Qalb tili",
     o: [
       ["💬", "Samimiy iltifot yoki iliq so‘z", { L: "Iliq so‘zlar" }],
       [
@@ -107,7 +107,6 @@ var Q = [
       ],
       ["🎁", "O‘ylab tanlangan kichik sovg‘a", { L: "Sovg‘alar" }],
       ["🤝", "Qiyin paytda amaliy yordam", { L: "Yordam va g‘amxo‘rlik" }],
-      ["🤗", "Quchoq, mehrli teginish", { L: "Jismoniy yaqinlik" }],
     ],
   },
   {
@@ -208,6 +207,22 @@ var Q = [
     ],
   },
   {
+    e: "🎨",
+    t: "Yoqtirgan rangi qanday?",
+    k: "text",
+    ph: "Masalan: binafsha, ko‘k, qizil...",
+    opt: 1,
+    lab: "Yoqtirgan rang",
+  },
+  {
+    e: "🌸",
+    t: "Yoqtirgan gulingiz qaysi?",
+    k: "text",
+    ph: "Masalan: atirgul, lolа, romashka...",
+    opt: 1,
+    lab: "Yoqtirgan gul",
+  },
+  {
     e: "🪄",
     t: "Bitta mo‘jiza qilish imkoningiz bo‘lsa, nimani o‘zgartirgan bo‘lardingiz?",
     k: "text",
@@ -290,7 +305,7 @@ function h(s) {
 function intro() {
   lit(0);
   app.innerHTML =
-    '<div class="card"><div class="emo">✨</div><h1>Keling, bir-birimizni yaqinroq taniylik!</h1><p>13 ta qiziqarli savol: psixologlar qo‘llaydigan shaxs turlari, sevgi tillari va qadriyatlar asosida, lekin o‘yin ko‘rinishida. To‘g‘ri yoki noto‘g‘ri javob yo‘q, faqat siz.</p><p class="small">⏱️ Taxminan 3 daqiqa. Har bir javob osmonda yangi yulduz yoqadi ✨</p><button class="btn" onclick="next()">Boshlaymiz 🚀</button>' +
+    '<div class="card"><div class="emo">✨</div><h1>⏱️ Taxminan 3 daqiqa. Har bir javob osmonda yangi yulduz yoqadi</h1><button class="btn" onclick="next()">Boshlaymiz 🚀</button>' +
     (AUTO ? "" : "") +
     "</div>";
 }
