@@ -291,9 +291,7 @@ function intro() {
   lit(0);
   app.innerHTML =
     '<div class="card"><div class="emo">✨</div><h1>Keling, bir-birimizni yaqinroq taniylik!</h1><p>13 ta qiziqarli savol: psixologlar qo‘llaydigan shaxs turlari, sevgi tillari va qadriyatlar asosida, lekin o‘yin ko‘rinishida. To‘g‘ri yoki noto‘g‘ri javob yo‘q, faqat siz.</p><p class="small">⏱️ Taxminan 3 daqiqa. Har bir javob osmonda yangi yulduz yoqadi ✨</p><button class="btn" onclick="next()">Boshlaymiz 🚀</button>' +
-    (AUTO
-      ? '<div class="note">🔒 Test oxirida javoblaringiz testni yuborgan do‘stingizga avtomatik yuboriladi.</div>'
-      : "") +
+    (AUTO ? "" : "") +
     "</div>";
 }
 function next() {
